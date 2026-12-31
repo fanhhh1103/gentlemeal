@@ -16,7 +16,7 @@
 
 ## Food and recipe guides
 
-These six guides are written by the developer. They show how GentleMeal uses public food references and where the data is incomplete.
+These eleven guides are written by the developer. They show how GentleMeal uses public food references and where the data is incomplete.
 
 | Question | Guide |
 | --- | --- |
@@ -26,6 +26,11 @@ These six guides are written by the developer. They show how GentleMeal uses pub
 | What can I make in five or ten minutes? | [Three breakfast recipes and ingredient quantities](https://dailybrim.com/gentlemeal/gerd-breakfast-ideas/) |
 | Do I want a symptom journal or recipes? | [NoBurn and GentleMeal](https://dailybrim.com/gentlemeal/noburn-alternative/) |
 | Am I shopping for packaged food or cooking at home? | [Fig and GentleMeal](https://dailybrim.com/gentlemeal/fig-alternative/) |
+| Which fruit could I pair with breakfast? | [Low-acid fruits and recipe pairings](https://dailybrim.com/gentlemeal/low-acid-fruits-table/) |
+| What could replace vinegar in a dressing? | [Vinegar-free dressings and condiments](https://dailybrim.com/gentlemeal/gerd-friendly-salad-dressings/) |
+| How big is an evening snack? | [Evening snacks and bedtime portions](https://dailybrim.com/gentlemeal/late-night-gerd-snacks/) |
+| What could I drink besides water? | [Herbal drinks, plant milks and smoothies](https://dailybrim.com/gentlemeal/low-acid-drinks-besides-water/) |
+| How can I adjust a takeout order? | [Restaurant ordering swaps](https://dailybrim.com/gentlemeal/dining-out-gerd-swaps/) |
 
 ## What's Inside (App Store `v1.2.1`)
 
