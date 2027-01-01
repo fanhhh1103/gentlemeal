@@ -1,8 +1,8 @@
 # GentleMeal Food Reference & Scoring Methodology
 
-> **General food information only — not medical advice.** Everyone reacts differently. GentleMeal does not diagnose or treat any condition. Talk to your doctor about your own diet.
+> **General food information only — not medical advice.** Everyone reacts differently. Talk to your doctor about your own diet.
 
-This document summarizes the public reference sources, non-guessing data policy, sample approximate pH figures, and two-mode planning boundaries used inside **GentleMeal** (`iOS 17+`, App Store `v1.2.1`).
+This document summarizes the public reference sources, non-guessing data policy, sample approximate pH figures, and two-mode planning boundaries used inside **GentleMeal: Acid Reflux & GERD** (`iOS 17+`, App Store `v1.2.1`).
 
 ---
 
@@ -32,6 +32,8 @@ Instead of silently inventing missing pH values with AI estimates, GentleMeal se
 | **Verified** | **249** | Verified public pH and/or trigger/nutrition records; displays full `0–100` deterministic score, clickable source citations, and portion recalculation (`0.5×`, `1×`, `1.5×`, `2×`). |
 | **pH Unverified (Score Suppressed)** | **71** | Carries verified fat or trigger notes without a verified FDA pH range; overall score is intentionally suppressed and labeled *"Known notes · pH unverified."* |
 | **Marked for Review** | **2** | Flagged transparently as *"Data needs review"* rather than estimated. |
+
+[Check a blank pH against a published 0 g fat value](missing-ph-and-zero-fat.md) using the USDA drinking water entry and a runnable display test.
 
 ---
 
@@ -70,6 +72,6 @@ Below is a small sample of approximate pH figures drawn from the public FDA/CFSA
 - **100% offline food lookup & meal planning**: Zero accounts, zero cloud sync, zero ads, and zero symptom or medication logs.
 - **On-device personal preferences**: Diet mode, 10-category food exclusions (dairy, gluten, poultry, fish, shellfish, pork, red meat, nuts, eggs, soy), meal swaps, and grocery lists remain strictly on the user's iPhone.
 - **Links**:
-  - App Store: https://apps.apple.com/us/app/gentlemeal-acid-reflux-gerd/id6823459519
+  - App Store: https://apps.apple.com/us/app/gentlemeal-acid-reflux-gerd/id6823459519?pt=129002719&ct=github_gm_methodology&mt=8
   - Support: https://efficient-wolverine-653.notion.site/GentleMeal-Support-3fbfad6ceffd807a9f5dd6e26a67b76d
   - Privacy Policy: https://efficient-wolverine-653.notion.site/GentleMeal-Privacy-Policy-3fbfad6ceffd80088861ce4d256ee0f4
